@@ -1,0 +1,22 @@
+{
+  "texto": "A feira do bairro será no sábado, das 8h às 13h, na praça central. Traga sacola reutilizável.",
+  "legenda_srt": "1\n00:00:01,000 --> 00:00:04,000\nFeira do bairro, sábado de manhã.\n",
+  "imagens": [
+    {
+      "src": "praca.jpg",
+      "alt": "Praça central com barracas coloridas"
+    }
+  ],
+  "cores": [
+    {
+      "nome": "texto",
+      "frente": "#ffffff",
+      "fundo": "#000000"
+    }
+  ],
+  "titulos": [
+    1,
+    2,
+    2
+  ]
+}
